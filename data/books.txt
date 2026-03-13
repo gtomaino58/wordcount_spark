@@ -1,0 +1,7 @@
+Apache Spark is a distributed data processing engine
+Spark is designed for big data processing
+Big data frameworks include Hadoop and Spark
+Spark allows fast distributed computation
+Data engineers use Spark for analytics
+Distributed systems require parallel computation
+Spark supports batch and streaming processing

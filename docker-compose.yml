@@ -1,0 +1,12 @@
+services:
+  spark:
+    image: spark:3.5.7
+    container_name: spark_wordcount
+    volumes:
+      - ./app:/app
+      - ./data:/data
+      - ./output:/output
+    working_dir: /app
+    tty: true
+    stdin_open: true
+    command: ["sleep", "infinity"]
